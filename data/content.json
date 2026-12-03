@@ -1,0 +1,610 @@
+{
+  "Nocturne": {
+    "metadata": {
+      "title": "Nocturne",
+      "description": "Whispering Woods & Sacred Smoke — Luxury Fragrances"
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "NocturneHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Nocturne",
+            "logoHref": "#home",
+            "links": [
+              {
+                "name": "Home",
+                "href": "#home",
+                "active": true
+              },
+              {
+                "name": "About",
+                "href": "#about"
+              },
+              {
+                "name": "Service",
+                "href": "#service"
+              },
+              {
+                "name": "Gallery",
+                "href": "#gallery"
+              },
+              {
+                "name": "Testimonial",
+                "href": "#testimonial"
+              },
+              {
+                "name": "FAQ",
+                "href": "#faq"
+              },
+              {
+                "name": "Contact",
+                "href": "#contact"
+              }
+            ],
+            "button": "Contact Us",
+            "buttonHref": "#contact"
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "NocturneBanner1": {
+            "backgroundImage": "/hero.webp",
+            "backgroundAlt": "Nocturne luxury fragrance bottles",
+            "eyebrow": "LUXURY FRAGRANCES",
+            "headingLine1": "WHISPERING WOODS",
+            "headingLine2": "& SACRED SMOKE",
+            "description": "A fragrance that lingers, a presence that stays.",
+            "buttonText": "SHOP NOW",
+            "buttonHref": "#service"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NocturneAbout1": {
+            "eyebrow": "OUR STORY",
+            "headingLine1": "Born from",
+            "headingLine2": "Contradictions",
+            "description": "Where rare woods meet delicate blooms. Earth meets mystery — Nocturne is a balance of opposites.",
+            "ctaText": "OUR PHILOSOPHY",
+            "ctaHref": "#service",
+            "images": [
+              {
+                "src": "/about-1.webp",
+                "alt": "Deep crimson floral bloom"
+              },
+              {
+                "src": "/about-2.webp",
+                "alt": "Textured rare aged wood"
+              },
+              {
+                "src": "/about-3.webp",
+                "alt": "Sacred incense smoke rising from bronze vessel"
+              }
+            ]
+          }
+        }
+      },
+      "Products": {
+        "variants": {
+          "NocturneProducts1": {
+            "eyebrow": "OUR COLLECTION",
+            "headingPrefix": "Premium",
+            "headingEmphasis": "Fragrances",
+            "subtitle": "Crafted for those who appreciate the finer things in life.",
+            "addToCartLabel": "Add to Cart",
+            "addedToCartLabel": "Added",
+            "wishlistLabel": "Toggle wishlist",
+            "inquireLabel": "Inquire to Order",
+            "notesLabel": "Key Notes",
+            "closeModalLabel": "Close fragrance details",
+            "prevLabel": "Previous fragrances",
+            "nextLabel": "Next fragrances",
+            "pageLabelPrefix": "Show collection page",
+            "perPage": 3,
+            "items": [
+              {
+                "id": "nocturne-rouge",
+                "title": "Nocturne Rouge",
+                "category": "EAU DE PARFUM",
+                "price": "$89.00",
+                "volume": "100 ml",
+                "notes": "Crimson Peony · Saffron · Smoked Cedar",
+                "description": "Velvet crimson petals drenched in evening dew, anchored by warm spiced saffron and charred cedarwood.",
+                "image": "/product-rouge.jpg",
+                "imageAlt": "Nocturne Rouge Eau de Parfum glass bottle on travertine stone",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-oud",
+                "title": "Nocturne Oud",
+                "category": "EAU DE PARFUM",
+                "price": "$99.00",
+                "volume": "100 ml",
+                "notes": "Aged Agarwood · Black Pepper · Labdanum",
+                "description": "Architectural and deeply resinous, weaving sun-cured agarwood through warm ambergris and dry spice.",
+                "image": "/product-oud.jpg",
+                "imageAlt": "Nocturne Oud Eau de Parfum bottle with brushed gold cap on aged bark",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-cedar",
+                "title": "Nocturne Cedar",
+                "category": "EXTRAIT DE PARFUM",
+                "price": "$115.00",
+                "volume": "100 ml",
+                "notes": "Atlas Cedar · Roasted Vetiver · Dark Musk",
+                "description": "A concentrated wood study capturing crisp walnut timber, earthy vetiver roots, and lingering dusk warmth.",
+                "image": "/product-cedar.jpg",
+                "imageAlt": "Nocturne Cedar Extrait de Parfum bottle with walnut cap on cedarwood",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-amber",
+                "title": "Nocturne Amber",
+                "category": "EAU DE PARFUM",
+                "price": "$94.00",
+                "volume": "100 ml",
+                "notes": "Sacred Incense · Benzoin · Golden Vanilla",
+                "description": "Luminous honeyed resins curling through delicate temple smoke for a radiant, skin-hugging trail.",
+                "image": "/hero.webp",
+                "imageAlt": "Nocturne Amber Eau de Parfum in the Nocturne bottle collection",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-velvet",
+                "title": "Nocturne Velvet",
+                "category": "EAU DE PARFUM",
+                "price": "$108.00",
+                "volume": "100 ml",
+                "notes": "Night Jasmine · Dark Plum · Sandalwood",
+                "description": "Intoxicating white jasmine petals veiled in dark stone fruit and creamy aged Mysore sandalwood.",
+                "image": "/about-1.webp",
+                "imageAlt": "Crimson floral heart notes of Nocturne Velvet",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-incense",
+                "title": "Nocturne Incense",
+                "category": "EXTRAIT DE PARFUM",
+                "price": "$124.00",
+                "volume": "100 ml",
+                "notes": "Omani Frankincense · Myrrh · Charred Oak",
+                "description": "Slow-burning sacred resins balanced with cool mineral stone and deep oakwood embers.",
+                "image": "/about-3.webp",
+                "imageAlt": "Rising incense smoke representing Nocturne Incense",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-rose",
+                "title": "Nocturne Rose",
+                "category": "EAU DE PARFUM",
+                "price": "$92.00",
+                "volume": "100 ml",
+                "notes": "Damask Rose · Pink Pepper · Patchouli",
+                "description": "A midnight interpretation of damask rose stripped of sweetness, sharpened by pepper and damp earth.",
+                "image": "/product-rouge.jpg",
+                "imageAlt": "Nocturne Rose Eau de Parfum crystal bottle",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-sandalwood",
+                "title": "Nocturne Sandalwood",
+                "category": "EXTRAIT DE PARFUM",
+                "price": "$118.00",
+                "volume": "100 ml",
+                "notes": "Creamy Sandalwood · Cardamom · Tonka",
+                "description": "Smooth, meditative wood warmed by crushed green cardamom pods and toasted tonka bean.",
+                "image": "/product-cedar.jpg",
+                "imageAlt": "Nocturne Sandalwood Extrait de Parfum bottle",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-vetiver",
+                "title": "Nocturne Vetiver",
+                "category": "EAU DE PARFUM",
+                "price": "$96.00",
+                "volume": "100 ml",
+                "notes": "Haitian Vetiver · Bergamot · Dry Bark",
+                "description": "Crisp smoky roots and bitter citrus rind grounded in sun-weathered forest timber.",
+                "image": "/about-2.webp",
+                "imageAlt": "Raw aged wood grain representing Nocturne Vetiver",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-gold",
+                "title": "Nocturne Gold",
+                "category": "EXTRAIT DE PARFUM",
+                "price": "$130.00",
+                "volume": "100 ml",
+                "notes": "Saffron Threads · Honeyed Oud · Ambergris",
+                "description": "Our richest reserve extrait blending red saffron threads with rare golden oud and luminous amber.",
+                "image": "/product-oud.jpg",
+                "imageAlt": "Nocturne Gold Extrait de Parfum flacon",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-myrrh",
+                "title": "Nocturne Myrrh",
+                "category": "EXTRAIT DE PARFUM",
+                "price": "$128.00",
+                "volume": "100 ml",
+                "notes": "Somali Myrrh · Cinnamon Bark · Guaiac Wood",
+                "description": "Balsamic myrrh tear drops warmed by spiced bark and smoky guaiac heartwood.",
+                "image": "/about-3.webp",
+                "imageAlt": "Smoldering resin incense for Nocturne Myrrh",
+                "href": "#contact"
+              },
+              {
+                "id": "nocturne-elixir",
+                "title": "Nocturne Elixir",
+                "category": "LIMITED EDITION",
+                "price": "$142.00",
+                "volume": "100 ml",
+                "notes": "Black Iris · Aged Cognac · Smoked Leather",
+                "description": "A limited nocturnal reserve pairing powdery iris butter with barrel-aged warmth and soft leather.",
+                "image": "/hero.webp",
+                "imageAlt": "Nocturne Elixir Limited Edition collection",
+                "href": "#contact"
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "NocturneGallery1": {
+            "eyebrow": "VISUAL ARCHIVE",
+            "headingPrefix": "Moments in",
+            "headingEmphasis": "Shadow & Light",
+            "subtitle": "An intimate study of rare botanicals, aged timber, and sacred smoke behind every flacon.",
+            "allCategoryLabel": "All",
+            "categories": [
+              "All",
+              "Atelier",
+              "Botanicals",
+              "Raw Woods",
+              "Alchemy"
+            ],
+            "ctaText": "Explore Full Gallery",
+            "ctaHref": "#contact",
+            "openLightboxLabel": "Inspect image",
+            "closeLightboxLabel": "Close gallery preview",
+            "prevLightboxLabel": "Previous image",
+            "nextLightboxLabel": "Next image",
+            "items": [
+              {
+                "id": "atelier-collection",
+                "title": "The Nocturne Flacons",
+                "category": "Atelier",
+                "caption": "Hand-poured amber vessels resting on raw travertine stone in warm dusk light.",
+                "image": "/hero.webp",
+                "imageAlt": "Nocturne perfume flacons arranged on stone pedestals",
+                "featured": true
+              },
+              {
+                "id": "crimson-peony",
+                "title": "Crimson Dew",
+                "category": "Botanicals",
+                "caption": "Velvet-petaled blooms harvested at first dusk for rich floral heart notes.",
+                "image": "/about-1.webp",
+                "imageAlt": "Deep crimson peony petals with golden stamens"
+              },
+              {
+                "id": "aged-agarwood",
+                "title": "Sculpted Heartwood",
+                "category": "Raw Woods",
+                "caption": "Sun-cured resinous bark aged to deepen its warm, earthy trail.",
+                "image": "/about-2.webp",
+                "imageAlt": "Textured aged wood grain bathed in warm amber light"
+              },
+              {
+                "id": "sacred-incense",
+                "title": "Sacred Smoke",
+                "category": "Alchemy",
+                "caption": "Slow-smoldering oud shavings curling upward from hammered brass.",
+                "image": "/about-3.webp",
+                "imageAlt": "Incense smoke rising from a bronze bowl"
+              },
+              {
+                "id": "golden-infusion",
+                "title": "Amber Maceration",
+                "category": "Alchemy",
+                "caption": "Small-batch botanical extracts resting in dark glass until perfectly balanced.",
+                "image": "/hero.webp",
+                "imageAlt": "Amber perfume bottles catching golden evening rays"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "NocturneTestimonial1": {
+            "eyebrow": "CLIENT REFLECTIONS",
+            "headingPrefix": "Voices of",
+            "headingEmphasis": "Quiet Devotion",
+            "subtitle": "Intimate impressions from those who wear Nocturne long after dusk falls.",
+            "prevLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "selectLabelPrefix": "View testimonial by",
+            "ratingLabelPrefix": "Rated out of 5:",
+            "items": [
+              {
+                "id": "elena-vance",
+                "name": "Elena Vance",
+                "role": "Creative Director, Milan",
+                "fragrance": "Nocturne Rouge",
+                "quote": "It opens like velvet crimson petals after rain, then settles into something unexpectedly warm and unforgettable. People always ask what lingers in the room after I leave.",
+                "rating": 5,
+                "image": "/about-1.webp",
+                "imageAlt": "Deep crimson floral inspiration for Nocturne Rouge"
+              },
+              {
+                "id": "julian-moreau",
+                "name": "Julian Moreau",
+                "role": "Architectural Historian, Paris",
+                "fragrance": "Nocturne Oud",
+                "quote": "Rarely does an oud feel this composed and architectural. There is smoke and aged cedar, yet it never shouts — it rests close to the skin like a tailored wool coat.",
+                "rating": 5,
+                "image": "/about-2.webp",
+                "imageAlt": "Aged heartwood texture inspiring Nocturne Oud"
+              },
+              {
+                "id": "soraya-al-mansoor",
+                "name": "Soraya Al-Mansoor",
+                "role": "Private Collector, Dubai",
+                "fragrance": "Nocturne Amber",
+                "quote": "My evening ritual begins with a single mist of Nocturne Amber. The balance between resinous incense and soft golden warmth feels deeply sacred and timeless.",
+                "rating": 5,
+                "image": "/about-3.webp",
+                "imageAlt": "Rising incense smoke inspiring Nocturne Amber"
+              },
+              {
+                "id": "marcus-thorne",
+                "name": "Marcus Thorne",
+                "role": "Art Curator, London",
+                "fragrance": "The Atelier Trio",
+                "quote": "Every detail — from the weighted glass flacon to the twelve-hour drydown — speaks of patience and restraint. Nocturne has completely replaced the rest of my shelf.",
+                "rating": 5,
+                "image": "/hero.webp",
+                "imageAlt": "Nocturne luxury fragrance flacons on stone"
+              }
+            ]
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "NocturneFAQ1": {
+            "eyebrow": "FREQUENTLY ASKED",
+            "headingPrefix": "Questions &",
+            "headingEmphasis": "Quiet Clarity",
+            "subtitle": "Everything you wish to know about our compositions, longevity, and bespoke concierge care.",
+            "helpEyebrow": "STILL HAVE A QUESTION?",
+            "helpTitle": "Speak with Our Fragrance Concierge",
+            "helpDescription": "Our perfumery specialists are happy to guide you toward a scent tailored to your presence.",
+            "ctaText": "Contact Us",
+            "ctaHref": "#contact",
+            "items": [
+              {
+                "id": "longevity-concentration",
+                "question": "How long do Nocturne fragrances last on skin?",
+                "answer": "Every Nocturne Eau de Parfum and Extrait is blended at a high oil concentration of 24% to 32% and macerated for twelve weeks. Expect 8 to 12 hours of evolving warmth on skin, and even longer on natural fabrics."
+              },
+              {
+                "id": "ingredient-sourcing",
+                "question": "Are your botanicals and woods ethically sourced?",
+                "answer": "Yes. We partner directly with sustainable harvests for aged agarwood, wild-collected resins, and cold-pressed florals, formulating exclusively with cruelty-free, phthalate-free ingredients."
+              },
+              {
+                "id": "discovery-sampling",
+                "question": "Can I experience the collection before choosing a full bottle?",
+                "answer": "Every full-size bottle ships with a complimentary 2 ml glass vial of the same scent so you can wear it across several evenings before breaking the ribbon seal on your full flacon."
+              },
+              {
+                "id": "bottle-storage",
+                "question": "How should I store my Nocturne flacon to preserve its depth?",
+                "answer": "Keep your bottle upright in a cool, shaded place away from direct sunlight and bathroom humidity. Our dark-tinted amber glass is crafted to shield delicate natural absolutes from UV light."
+              },
+              {
+                "id": "layering-ritual",
+                "question": "Can Nocturne scents be layered together?",
+                "answer": "All Nocturne compositions share a warm resinous architecture, allowing effortless layering. Pair Nocturne Rouge over Nocturne Oud for heightened floral smoke, or soften either with Nocturne Amber."
+              },
+              {
+                "id": "shipping-gifting",
+                "question": "Do orders arrive gift-wrapped with bespoke presentation?",
+                "answer": "Each order is nestled inside our signature textured espresso box sealed with brushed gold foil. Complimentary handwritten note cards may be requested at checkout."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NocturneContact1": {
+            "eyebrow": "PRIVATE CONCIERGE",
+            "headingPrefix": "Begin a",
+            "headingEmphasis": "Quiet Conversation",
+            "subtitle": "Whether seeking a bespoke fragrance consultation, private gifting, or atelier appointment, our specialists are at your service.",
+            "hoursLabel": "ATELIER HOURS",
+            "hoursValue": "Monday – Saturday, 10:00 AM – 7:00 PM EST",
+            "details": [
+              {
+                "id": "email",
+                "icon": "mail",
+                "label": "ATELIER EMAIL",
+                "value": "concierge@nocturneparfums.com",
+                "subtext": "Personal replies within 24 hours",
+                "href": "mailto:concierge@nocturneparfums.com"
+              },
+              {
+                "id": "phone",
+                "icon": "phone",
+                "label": "PRIVATE LINE",
+                "value": "+1 (212) 555-0194",
+                "subtext": "Direct specialist assistance",
+                "href": "tel:+12125550194"
+              },
+              {
+                "id": "salon",
+                "icon": "map-pin",
+                "label": "FLAGSHIP SALON",
+                "value": "148 Mercer Street, SoHo, New York",
+                "subtext": "Private fittings & walk-in visits",
+                "href": "https://maps.google.com/?q=148+Mercer+Street+New+York"
+              }
+            ],
+            "form": {
+              "title": "Send a Note",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Evelyn Laurent",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "evelyn@example.com",
+              "subjectLabel": "Inquiry Subject",
+              "subjectOptions": [
+                "Fragrance Consultation",
+                "Private Gifting & Bespoke Orders",
+                "Boutique Appointment",
+                "Press & Partnerships"
+              ],
+              "messageLabel": "Message",
+              "messagePlaceholder": "Share the notes, occasion, or questions you have in mind...",
+              "submitText": "Send Inquiry",
+              "submittingText": "Sending...",
+              "successTitle": "Your Note Has Been Received",
+              "successMessage": "Thank you for reaching out to Nocturne. Our fragrance concierge will respond thoughtfully within one business day.",
+              "resetText": "Send Another Inquiry"
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NocturneFooter1": {
+            "logo": "/logo.webp",
+            "logoAlt": "Nocturne",
+            "logoHref": "#home",
+            "tagline": "Whispering Woods & Sacred Smoke",
+            "description": "Crafted in small batches from rare aged woods, crimson botanicals, and sacred resins for those who dwell in quiet elegance.",
+            "newsletter": {
+              "eyebrow": "THE ATELIER DISPATCH",
+              "description": "Receive private invitations to seasonal editions and nocturnal releases.",
+              "placeholder": "Your email address",
+              "buttonText": "Subscribe",
+              "successMessage": "Welcome to Nocturne. You are on our private list."
+            },
+            "columns": [
+              {
+                "title": "Navigation",
+                "links": [
+                  {
+                    "name": "Home",
+                    "href": "#home"
+                  },
+                  {
+                    "name": "About",
+                    "href": "#about"
+                  },
+                  {
+                    "name": "Gallery",
+                    "href": "#gallery"
+                  },
+                  {
+                    "name": "Testimonial",
+                    "href": "#testimonial"
+                  },
+                  {
+                    "name": "FAQ",
+                    "href": "#faq"
+                  },
+                  {
+                    "name": "Contact",
+                    "href": "#contact"
+                  }
+                ]
+              },
+              {
+                "title": "Collections",
+                "links": [
+                  {
+                    "name": "Nocturne Rouge",
+                    "href": "#service"
+                  },
+                  {
+                    "name": "Nocturne Oud",
+                    "href": "#service"
+                  },
+                  {
+                    "name": "Nocturne Amber",
+                    "href": "#service"
+                  },
+                  {
+                    "name": "Explore All",
+                    "href": "#service"
+                  }
+                ]
+              },
+              {
+                "title": "Atelier",
+                "links": [
+                  {
+                    "name": "148 Mercer Street, New York",
+                    "href": "https://maps.google.com/?q=148+Mercer+Street+New+York"
+                  },
+                  {
+                    "name": "concierge@nocturneparfums.com",
+                    "href": "mailto:concierge@nocturneparfums.com"
+                  },
+                  {
+                    "name": "+1 (212) 555-0194",
+                    "href": "tel:+12125550194"
+                  }
+                ]
+              }
+            ],
+            "social": [
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "Pinterest",
+                "icon": "pinterest",
+                "href": "https://www.pinterest.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "bottomBar": {
+              "copyright": "© 2026 Nocturne Parfums. All rights reserved.",
+              "backToTopLabel": "Back to Top",
+              "links": [
+                {
+                  "name": "Privacy Policy",
+                  "href": "/privacy-policy"
+                },
+                {
+                  "name": "Terms of Service",
+                  "href": "/terms"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
