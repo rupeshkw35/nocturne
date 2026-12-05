@@ -243,9 +243,13 @@ export default function Footer({ data = defaultFooterData }: FooterProps) {
             </div>
           </motion.div>
 
-          <div className="grid grid-cols-1 gap-10 sm:grid-cols-3 lg:col-span-7 lg:gap-8 lg:pl-8">
-            {data.columns.map((column) => (
-              <motion.div key={column.title} variants={rise}>
+          <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:col-span-7 lg:gap-8 lg:pl-8">
+            {data.columns.map((column, index) => (
+              <motion.div
+                key={column.title}
+                variants={rise}
+                className={index === 2 ? "col-span-2 sm:col-span-1" : ""}
+              >
                 <h3 className="font-sans text-[11px] font-medium uppercase tracking-[0.24em] text-[#d4af63]">
                   {column.title}
                 </h3>

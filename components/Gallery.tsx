@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import {
   AnimatePresence,
   LayoutGroup,
@@ -465,44 +464,6 @@ export default function Gallery({ data = defaultGalleryData }: GalleryProps) {
             </motion.div>
           </AnimatePresence>
         </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: reduce ? 0 : 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.8 }}
-          transition={{ duration: 0.7, ease }}
-          className="mt-14 flex justify-center"
-        >
-          <Link
-            href={data.ctaHref}
-            className="group inline-flex items-center gap-3 font-sans text-[11.5px] font-medium uppercase tracking-[0.22em] text-[#f5efe6] transition-colors duration-300 hover:text-[#d4af63] focus-visible:outline-none focus-visible:text-[#d4af63]"
-          >
-            <span className="relative pb-1.5">
-              {data.ctaText}
-              <span
-                aria-hidden="true"
-                className="absolute bottom-0 left-0 h-px w-full bg-white/20"
-              />
-              <span
-                aria-hidden="true"
-                className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-0 bg-[#d4af63] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-x-100 group-focus-visible:scale-x-100"
-              />
-            </span>
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="h-3.5 w-3.5 transition-transform duration-300 ease-out group-hover:translate-x-1"
-            >
-              <path d="M5 12h14" />
-              <path d="m13 6 6 6-6 6" />
-            </svg>
-          </Link>
-        </motion.div>
       </div>
 
       <AnimatePresence>

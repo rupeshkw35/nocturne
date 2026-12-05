@@ -22,7 +22,7 @@
                 "href": "#about"
               },
               {
-                "name": "Service",
+                "name": "Collection",
                 "href": "#service"
               },
               {
@@ -268,8 +268,6 @@
               "Raw Woods",
               "Alchemy"
             ],
-            "ctaText": "Explore Full Gallery",
-            "ctaHref": "#contact",
             "openLightboxLabel": "Inspect image",
             "closeLightboxLabel": "Close gallery preview",
             "prevLightboxLabel": "Previous image",
@@ -315,6 +313,14 @@
                 "caption": "Small-batch botanical extracts resting in dark glass until perfectly balanced.",
                 "image": "/hero.webp",
                 "imageAlt": "Amber perfume bottles catching golden evening rays"
+              },
+              {
+                "id": "cedar-reserve",
+                "title": "Warm Timber & Brass",
+                "category": "Raw Woods",
+                "caption": "Carved walnut and aged cedarwood resting beside our deep bronze extrait flacon.",
+                "image": "/product-cedar.jpg",
+                "imageAlt": "Nocturne Cedar Extrait de Parfum bottle on carved cedarwood"
               }
             ]
           }
@@ -445,9 +451,9 @@
                 "id": "phone",
                 "icon": "phone",
                 "label": "PRIVATE LINE",
-                "value": "+1 (212) 555-0194",
+                "value": "+100000",
                 "subtext": "Direct specialist assistance",
-                "href": "tel:+12125550194"
+                "href": "tel:+100000"
               },
               {
                 "id": "salon",
@@ -560,8 +566,8 @@
                     "href": "mailto:concierge@nocturneparfums.com"
                   },
                   {
-                    "name": "+1 (212) 555-0194",
-                    "href": "tel:+12125550194"
+                    "name": "+100000",
+                    "href": "tel:+100000"
                   }
                 ]
               }

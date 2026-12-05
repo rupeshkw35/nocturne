@@ -116,8 +116,6 @@ export interface GalleryVariant {
   subtitle: string;
   allCategoryLabel: string;
   categories: string[];
-  ctaText: string;
-  ctaHref: string;
   openLightboxLabel: string;
   closeLightboxLabel: string;
   prevLightboxLabel: string;
