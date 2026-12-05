@@ -23,7 +23,7 @@
               },
               {
                 "name": "Collection",
-                "href": "#service"
+                "href": "#collection"
               },
               {
                 "name": "Gallery",
@@ -69,7 +69,7 @@
             "headingLine2": "Contradictions",
             "description": "Where rare woods meet delicate blooms. Earth meets mystery — Nocturne is a balance of opposites.",
             "ctaText": "OUR PHILOSOPHY",
-            "ctaHref": "#service",
+            "ctaHref": "#collection",
             "images": [
               {
                 "src": "/about-1.webp",
@@ -443,17 +443,17 @@
                 "id": "email",
                 "icon": "mail",
                 "label": "ATELIER EMAIL",
-                "value": "concierge@nocturneparfums.com",
+                "value": "info@xyz.com",
                 "subtext": "Personal replies within 24 hours",
-                "href": "mailto:concierge@nocturneparfums.com"
+                "href": "mailto:info@xyz.com"
               },
               {
                 "id": "phone",
                 "icon": "phone",
                 "label": "PRIVATE LINE",
-                "value": "+100000",
+                "value": "+1 000-000-000",
                 "subtext": "Direct specialist assistance",
-                "href": "tel:+100000"
+                "href": "tel:+1000000000"
               },
               {
                 "id": "salon",
@@ -538,19 +538,19 @@
                 "links": [
                   {
                     "name": "Nocturne Rouge",
-                    "href": "#service"
+                    "href": "#collection"
                   },
                   {
                     "name": "Nocturne Oud",
-                    "href": "#service"
+                    "href": "#collection"
                   },
                   {
                     "name": "Nocturne Amber",
-                    "href": "#service"
+                    "href": "#collection"
                   },
                   {
                     "name": "Explore All",
-                    "href": "#service"
+                    "href": "#collection"
                   }
                 ]
               },
@@ -562,12 +562,12 @@
                     "href": "https://maps.google.com/?q=148+Mercer+Street+New+York"
                   },
                   {
-                    "name": "concierge@nocturneparfums.com",
-                    "href": "mailto:concierge@nocturneparfums.com"
+                    "name": "info@xyz.com",
+                    "href": "mailto:info@xyz.com"
                   },
                   {
-                    "name": "+100000",
-                    "href": "tel:+100000"
+                    "name": "+1 000-000-000",
+                    "href": "tel:+1000000000"
                   }
                 ]
               }

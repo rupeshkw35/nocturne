@@ -126,7 +126,7 @@ export default function Products({ data = defaultProductsData }: ProductsProps) 
 
   return (
     <section
-      id="service"
+      id="collection"
       ref={sectionRef}
       className={`${accent.className} scroll-mt-20 overflow-hidden border-t border-[#d8c7b0]/70 bg-[#f0e5d7] text-[#151412]`}
     >
